@@ -1,0 +1,22 @@
+{
+    "users": [
+        {
+            "username": "Xen",
+            "password": "$2b$12$KHx.06zkU6M1r4rTeV3RyuR8c0.wgNyD9Guw1.1ZPkLlb5JJita5i",
+            "role": "admin",
+            "plan": "vip",
+            "attacks_made": 5,
+            "joined_at": "19/05/2025",
+            "expires_at": "29/05/999999"
+        },
+        {
+            "username": "cirqueira",
+            "password": "$2b$12$UuOoIKecim0RkI2tfI8/bOlMOmdpd8K2QvOWj41ifHSI4JWYsyKcS",
+            "role": "user",
+            "plan": "premium",
+            "attacks_made": 0,
+            "joined_at": "22/12/2025",
+            "expires_at": "20/02/2026"
+        }
+    ]
+}
